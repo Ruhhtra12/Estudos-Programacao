@@ -1,0 +1,21 @@
+{
+  "name": "segundospassos",
+  "version": "1.0.0",
+  "description": "Aqui testamos e tentamos aprender MVC",
+  "license": "ISC",
+  "author": "Arthur Castro",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "test": "jest test/* --coverage"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mysql2": "^3.26.1",
+    "sequelize": "^6.37.8"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
